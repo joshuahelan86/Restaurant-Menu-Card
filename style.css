@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    color: darkred;
+    text-shadow: 2px 2px 4px lightgray;
+}
+
+.tagline {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.special-offer {
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    transform: scale(1.03);
+}
+
+.menu-card {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px lightgray;
+}
+
+h2 {
+    text-decoration: underline;
+    color: steelblue;
+}
+
+.dish {
+    text-indent: 25px;
+    line-height: 1.6;
+}
+
+.price {
+    float: right;
+    font-weight: bold;
+    color: green;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
